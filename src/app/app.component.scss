@@ -1,0 +1,49 @@
+/* Global layout shift prevention */
+:host {
+  // display: block;
+  /* Use only style containment to allow fixed positioning in children */
+  contain: style paint;
+}
+
+/* Router outlet containment */
+router-outlet {
+  display: contents;
+}
+
+/* Container stability */
+.container, .container-fluid {
+  contain: size layout style;
+}
+
+/* Row and column stability - important for Bootstrap grid */
+.row {
+  contain: layout style paint;
+}
+
+.col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
+.col-7, .col-8, .col-9, .col-10, .col-11, .col-12,
+.col-lg-1, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5,
+.col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-lg-10,
+.col-lg-11, .col-lg-12 {
+  contain: layout style paint;
+}
+
+/* Section stability */
+section {
+  contain: layout style paint;
+}
+
+/* Image and media stability */
+img {
+  contain: paint;
+}
+
+/* Text container stability */
+[class*="text-"] {
+  contain: layout style;
+}
+
+/* Button stability */
+button, a.btn, .btn {
+  contain: layout style paint;
+}

@@ -1,0 +1,142 @@
+<section class="sticky-nav">
+    <nav class="navbar navbar-expand-lg">
+        <!-- <app-menu class="menu"></app-menu> -->
+        <div class="container-fluid pb-1 px-xl-4 px-3 align-items-center">
+            <!-- <div class="container-fluid py-1 px-xl-5 px-lg-4 px-4  align-items-center "> -->
+            <!-- <div class="d-flex justify-content-start align-items-start logoDiv">
+                <div class="d-flex align-items-start">
+                    <img src="../../../assets/Layer2.svg" width="170" height="70" alt="" routerLink="/home" />
+                </div>
+            </div> -->
+            <a class="navbar-brand me-xl-5 me-lg-2">
+                <!-- <img ngSrc="/assets/images/Layer2.svg" class="" width="170" height="70" alt="logo" (click)="openWebsite('home')"> -->
+                <img ngSrc="/assets/images/Layer2.svg" class="" width="170" height="39" alt="logo" (click)="openWebsite('home')">
+                <!-- <img src="/assets/images/Layer2.svg" class="" width="170" height="70" alt="logo" (click)="openWebsite('home')"> -->
+
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item  d-lg-none d-block">
+                        <div class="smImg d-flex justify-content-between align-items-center">
+                            <img src="/assets/images/Layer2.svg" width="180" height="70" alt="" routerLink="/home" />
+                            <div class="d-flex">
+                                <div class="nav-item me-2">
+                                    <button class="btn translate" (click)="useLanguage()">
+                                        {{ currentLang=='En'? 'ع' : 'EN' }}
+                                    </button>
+                                    <!-- <button class="btn translate" (click)="useLanguage('en')" >En</button> -->
+                                </div>
+
+                                <div class="closeCont">
+                                    <i class="fa-solid fa-arrow-right fa-lg btn-closee" id="close"
+                                        (click)="closeBtn()"></i>
+                                    <i class="fa-solid fa-arrow-left fa-lg btn-closee" id="close"
+                                        (click)="closeBtn()"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <!-- home -->
+                    <li class="nav-item">
+                        <a class="nav-link"  (click)="openWebsite('home')" aria-current="page"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.HOME" |
+                            translate }}</a>
+                    </li>
+                    <!-- about -->
+                    <li class="nav-item dropdown">
+                        <button class="nav-link" data-bs-toggle="collapse" routerLinkActive="active-link"
+                            data-bs-target="#navbarSupportedContentn" (click)="closeBtn()" data-bs-toggle="dropdown"
+                            aria-expanded="false">{{
+                            "NAV.about" | translate }}
+                            <i class="fa-solid fa-angle-down ms-1"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" data-bs-toggle="collapse"
+                                    data-bs-target="#navbarSupportedContentn" (click)="closeBtn()"
+                                   (click)="openWebsite('about-us')">{{ "NAV.about" |
+                                    translate }}</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" data-bs-toggle="collapse"
+                                    data-bs-target="#navbarSupportedContentn" (click)="closeBtn()"
+                                     (click)="openWebsite('company')">{{ "NAV.ourCompany" |
+                                    translate }}</a>
+                            </li>
+                            <!-- <li><a class="dropdown-item" href="#">Something else here</a></li> -->
+                        </ul>
+                    </li>
+                    <!-- services -->
+                    <li class="nav-item">
+                        <a class="nav-link"  (click)="openWebsite('service')"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.services" |
+                            translate }}</a>
+                    </li>
+                    <!-- projects -->
+                    <li class="nav-item">
+                        <a class="nav-link"  (click)="openWebsite('projects')"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.PROJECTS" |
+                            translate }}</a>
+                    </li>
+                    <!-- clients -->
+                    <li class="nav-item">
+                        <a class="nav-link"  (click)="openWebsite('clients')"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.clients" |
+                            translate }}</a>
+                    </li>
+                    <!-- technoloty -->
+                    <li class="nav-item">
+                        <a class="nav-link" (click)="openWebsite('technologies')"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.technologies" |
+                            translate }}</a>
+                    </li>
+                    <!-- contact -->
+                    <li class="nav-item">
+                        <a class="nav-link"  (click)="openWebsite('contact')"
+                            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContentn" (click)="closeBtn()">{{
+                            "NAV.contact" |
+                            translate }}</a>
+                    </li>
+
+                </ul>
+
+                <!-- Right side buttons for XL screens -->
+                <div class=" d-flex justify-content-end align-items-center flex-lg-row flex-column">
+                    <!-- call us -->
+                    <div class="nav-item callBtn me-2">
+                        <a class="btn" href="tel:+966599209361">
+                            {{ "NAV.callUs" | translate }}
+                        </a>
+                    </div>
+                    <!-- profile -->
+                    <div class="nav-item me-2 profile">
+                        <button class="btn" (click)="openCompanyProfile()">
+                            {{ "NAV.companyProfile" | translate }}
+                        </button>
+                    </div>
+                    <!-- lang -->
+                    <div class="nav-item d-lg-flex d-none">
+                        <button class="btn translate" (click)="useLanguage()">
+                            {{ currentLang =='En'? 'ع' : 'EN' }}
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+</section>

@@ -1,0 +1,94 @@
+.card-image {
+    margin-bottom: 1.5rem;
+    border-radius: 20px;
+    width: 100%;
+    /* Use aspect ratio that matches mobile display dimensions (273x252) */
+    aspect-ratio: 273 / 252;
+    transition: all .5s ease-in-out;
+    overflow: hidden;
+    background-color: #f0f0f0; /* Prevent shift */
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block; /* Prevent inline spacing */
+        background-color: transparent;
+    }
+}
+
+.card-image:hover {
+    animation: border-appearance .5s ease forwards;
+    border: 2.5px solid #a8cff0;
+    box-shadow: 0 4px 45px 0 rgba(27, 65, 115, .3);
+
+}
+
+@keyframes border-appearance {
+    0% {
+        border: 2.5px solid #a8cff0;
+    }
+
+    100% {
+        border: 2.5px solid #2c5fa2;
+    }
+
+}
+
+
+.card-cont p {
+
+    font-size: 14px;
+    font-size: 400;
+    margin-bottom: 0rem;
+}
+
+.card-cont h5 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: black;
+    // margin-top: 1.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+@media (min-width:991px) and (max-width:1250px) {
+    .card-cont p {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width:990px) {
+    .card-cont p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width:565px) {
+    .card-cont p {
+        font-size: 13px !important;
+    }
+
+    .card-cont h5 {
+        font-size: 17px;
+    }
+.card-image{
+    aspect-ratio: 273/252;
+}
+}
+
+@media (max-width:320px) {
+    .card-cont p {
+        font-size: 12px !important;
+    }
+
+    .card-cont h5 {
+
+        // font-size: .9rem !important;
+        font-size: 1rem !important;
+    }
+
+
+}

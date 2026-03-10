@@ -1,0 +1,98 @@
+{
+  "mobileAppDev": "Mobile Applications Development",
+  "serviceDetails": "We offer customization of applications and websites as requested by the client. Our programming capabilities range from IOS & Android to Flutter, .Net core, Backend, and 14 more languages. We invite you to contact us for further details and download our company profile.",
+  "project": "Projects",
+  "projectText": "We have an extensive history of providing solutions for SMBs and large enterprises. Here is a snapshot of some of our complex projects that have been completed.",
+  "servicesTitle1": "Grow your business with the right mobile solutions",
+  "servicesText1": "Custom mobile application development allows you to leverage modern technology to capitalize on new business processes, increase market presence and make a name for yourself. Our experienced design methodologies and high-quality processes will help you optimize the value of your application, so you can create an intuitive and feature-rich product that users adore.",
+  "servicesTitle2": "Meet users’ increasingly demanding expectations",
+  "servicesText2": "To develop premier mobile applications, a combination of healthy system architecture and expert code is required. Our team assists you in selecting the most suitable technologies to accelerate the mobile app development process and guarantee our users gain the high-quality experience they deserve.",
+  "servicesTitle3": "How to choose the technology for the application?",
+  "servicesText3": "When developing a custom mobile app, selecting the best technology is critical in achieving optimal results. Cross-platform technologies can offer many advantages such as faster development time and reduced cost. When it comes to more basic apps without specific platform requirements React Native has become a popular choice due to its performance, user-friendliness and attractive UI design capabilities. Of course, native app development may be superior in some cases; however, cross-platform solutions should also be taken into account when designing your app.",
+  "reqText": "Request a free consultation and let us help you transform your idea into reality.",
+  "reqBtn": "Call for a Consultation",
+
+  "companyStrategy": "Our Strategic Approach to Mobile Application Development",
+  "vission" : "Our vision is to become your trusted partner in the journey toward success and excellence, positioning us among the leading mobile app development companies in Jeddah and across Saudi Arabia.",
+ "phoneNumber" :"+966599209361",
+  "NAV": {
+    "HOME": "Home",
+    "PROJECTS": "Projects",
+    "about": "About Us",
+    "ourCompany": "Our Companies",
+    "services": "Services",
+    "clients": "Clients",
+    "technologies": "Technologies",
+    "contact": "Contact",
+    "companyProfile": "Company Profile",
+    "callUs": "Call Us"
+  },
+  "projects": {
+    "paterea": "Petarea",
+    "binladin": "Binladin Group",
+    "codency": "Codency",
+    "myClinic": "My Clinic",
+    "wataniya": "Wataniya Insurance",
+    "baddlha": "Baddlha"
+  },
+  "r": "Testimonials",
+  "testiText": "We are trusted by a diverse group of clients and are renowned for our exceptional services and long-term relationships with them.",
+  "reviews": {
+    "1": {
+      "name": "Sara Alzhrani",
+      "title": "PR Specialist",
+      "description": "I’m lucky because I work in the company and they are the best team."
+    },
+    "2": {
+      "name": "Mohamed Negm",
+      "title": "Projects Coordinator",
+      "description": "Very respectful treatment."
+    },
+    "3": {
+      "name": "Ahmed Al Dada",
+      "title": "IT Manager",
+      "description": "We would like to thank you all for the hard work you have done over the last night. That support is a recognition of both all your hard work and the dedication that you have made last night to make our company website back. This wouldn't have been possible without you."
+    },
+    "4": {
+      "name": "Abdullah Al hajri",
+      "title": "CEO",
+      "description": "I cooperated with them in an application related to real estate, and the Launch soon. I found excellent treatment from them, flexibility in paying dues, following up with the customer and keeping him constantly informed of development related to his project through weekly meetings. I ask God to bless them"
+    },
+    "5": {
+      "name": "Husam Sendi",
+      "title": "CEO",
+      "description": "Thank you, our success partners."
+    },
+    "6": {
+      "name": "Mina Makar",
+      "title": "Creative Manager",
+      "description": "UD-Tech is an outstanding software company that is highly professional and creative. They take a personalized approach to every project and consistently deliver exceptional results. I highly recommend them to anyone in need of software solutions."
+    },
+    "7": {
+      "name": "Abdullah Alamody",
+      "title": "CEO",
+      "description": "The most beautiful thing High-end treatment Fast response."
+    },
+    "8": {
+      "name": "Abdullrahman Alsafar",
+      "title": "Hubstation CEO",
+      "description": "A very professional team led by Mostafa and Omar. Working with them was smooth, they were easily accessible at any time. The project was massive, and to be honest, they were more than up to the task."
+    }
+  },
+  "footer": {
+    "leftText": "We do design, code & develop software finally launch.",
+    "quicklinks": "QuickLinks",
+    "clients": "Clients",
+    "websites": "Websites",
+    "mobApp": "Mobile Apps",
+    "electInvoice": "Electronic Invoice",
+    "Technology": "Technologies",
+    "other": "Other",
+    "ourProjects": "Our Projects",
+    "installApp": "InstallApp",
+    "copyRight": "Copyright 2025 UD-Tech Software Company",
+    "policy": "All Rights Reserved | Terms and Conditions | Privacy Policy",
+    "address": "7808 King Fahd Br Rd, Al Faisaliyah District, <br /> 3552, Jeddah 23442، Saudi Arabia",
+    "techAdvice": "Technical Advice"
+  }
+}

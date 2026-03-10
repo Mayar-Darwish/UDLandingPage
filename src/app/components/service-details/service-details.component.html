@@ -1,0 +1,78 @@
+<section class="">
+    <section class="main-sec py-md-5 py-3 overflow-hidden">
+        <div class="container mt-lg-5 mt-3">
+            <div class="row px-xl-4">
+                <div class="col-12">
+                    <div class="pages">
+                        <span class="me-md-3 me-2 mainPage" (click)="openWebsite('home')">{{
+                            "NAV.HOME" | translate
+                            }}</span>
+                        <span class="me-md-3 me-2  mainPage">
+                            <!-- <i class="fa-solid fa-angle-right"></i><i class="fa-solid fa-angle-left"></i> -->
+                            <fa-icon [icon]="faAngleRight " class="right"></fa-icon>
+                            <fa-icon [icon]="faAngleLeft" class="left"></fa-icon>
+                        </span>
+                        <span class="me-md-3 me-2 mainPage" (click)="openWebsite('service')">{{
+                            "NAV.services" | translate
+                            }}</span>
+                        <span class="me-md-3 me-2 angle">
+                            <!-- <i class="fa-solid fa-angle-right"></i><i
+                                class="fa-solid fa-angle-left"></i> -->
+                            <fa-icon [icon]="faAngleRight " class="right"></fa-icon>
+                            <fa-icon [icon]="faAngleLeft" class="left"></fa-icon>
+                        </span>
+                        <span class="angle">{{"mobileAppDev" | translate}}</span>
+                    </div>
+                </div>
+                <div class="col-12 d-lg-none d-block">
+                    <div class="project-cont">
+                        <h1>{{"mobileAppDev" | translate}}</h1>
+                        <p class="mb-4 ">{{'serviceDetails' | translate}}</p>
+                    </div>
+                </div>
+                <div class="col-lg-7 order-lg-2 order-3">
+                    <div class="project-cont">
+                        <h1 class="d-lg-block d-none">{{"mobileAppDev" | translate}}</h1>
+                        <p class="mb-5 d-lg-block d-none">{{'serviceDetails' | translate}}</p>
+                        <h3>{{'project' | translate}}</h3>
+                        <p>{{"projectText" | translate}}</p>
+                        <!--  -->
+                    </div>
+                </div>
+                <!-- d-flex justify-content-lg-end justify-content-center align-items-start -->
+                <div class="col-lg-5  order-lg-3 order-2 imgCol">
+                    <div class="image  text-lg-end text-center">
+                      
+                        <!-- <img ngSrc="/assets/images/custom (1).webp" width="411" height="379"
+                            ngSrcset="100w, 200w, 300w"
+                            alt="custom image" priority /> -->
+                        <!-- <img ngSrc="/assets/images/custom.webp"
+                            ngSrcset="/assets/images/mainImg.jpeg 565w, /assets/images/custom (1).webp 1200w"
+                            sizes="(max-width: 565px) 100vw, 411px" width="411" height="379" alt="custom image"
+                            priority /> -->
+                        <img [ngSrc]="isMobile ? '/assets/images/custom(2).webp' : '/assets/images/custom(1).webp'"
+                            width="411" height="379" priority alt="Description of image" />
+                        <!-- <img [ngSrc]="isMobile ? '/assets/images/mainImg.jpeg' : '/assets/images/custom(1).webp'"
+                            width="411" height="379" priority alt="Description of image" /> -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="design py-2">
+        <div class="container mt-4 mb-5">
+            <div class="row px-xl-5 px-2 design-col"></div>
+            <div class="row gy-lg-5 gy-4 px-xl-5 px-2 cardRow">
+                <div class="col-lg-4 col-6 toyota-card" *ngFor="let project of projects; let i = index">
+                    <app-card [title]="project.name " [image]="isMobile ? project.mobImg : project.image" [isPriority]="i === 0"
+                        (click)="openWebsite('projects/' + project.id)"></app-card>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- re -->
+</section>

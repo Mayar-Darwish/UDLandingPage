@@ -1,0 +1,238 @@
+.footer{
+    position: relative;
+    z-index: 1;
+}
+:dir(rtl){
+    .me-3{
+        margin-left: 1rem;
+        margin-right: 0rem !important;
+    }
+    .me-4{
+        margin-right: 0rem !important;
+        margin-left: 1.5rem;
+    }
+}
+.footer {
+    overflow: hidden;
+    background-color: #2C5FA2;
+    padding-top: 6rem;
+}
+
+.col-lg-3 {
+    padding: 0rem;
+}
+
+
+
+.logoImg {
+    width: 250px;
+    margin-bottom: 1.7rem;
+
+    img {
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+    }
+}
+
+.follow {
+    font-size: .95rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+}
+
+// .mediaICons {
+//     align-items: baseline;
+// }
+
+.icons {
+    // margin-left: .5rem;
+    margin-top: 2.4rem;
+     cursor: pointer;
+}
+
+.icons i {
+    color: white;
+    display: inline-block;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.icons i::before {
+     cursor:pointer !important;
+     visibility: visible !important;
+     opacity: 1 !important;
+}
+    
+.text {
+    padding-top: 0rem;
+    font-size: 18px;
+    font-weight: 400;
+    color: #FFFFFF99;
+
+}
+
+.routerLinks ul {
+    padding: 0rem .2rem;
+}
+
+li,
+.content {
+    list-style: none;
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 30px;
+    margin-bottom: .4rem;
+}
+
+li a , .content {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+.info-content i {
+     color: white;
+     width: 1.5rem;
+     height: 1.5rem;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     flex-shrink: 0; /* prevents icon from shrinking and causing shift */
+     visibility: visible !important;
+     opacity: 1 !important;
+}
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 1.5rem;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.routerLinks h3,
+.installLinks h3 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.installLinks p {
+    font-size: .93;
+    font-weight: 400;
+}
+
+.badges {
+    margin-bottom: 2rem;
+
+    img:first-child {
+        margin-right: .5rem;
+    }
+}
+
+:dir(rtl) {
+    .badges img:first-child {
+        margin-left: .5rem;
+        margin-right: 0rem;
+    }
+
+    // .footer-right {
+    //     text-align: left !important;
+    // }
+
+    // .design {
+    //     text-align: right !important;
+    // }
+
+}
+
+.footer-right {
+    // direction: ltr !important;
+}
+
+.active-link {
+    color: #1365DF !important;
+    font-weight: 600 !important;
+}
+
+// .content{
+//     font-size: 1rem;
+//     font-weight: 400;
+//     color: #303B4A;
+//     line-height: 30px;
+// }
+
+@media (max-width:1200px) and (min-width:991px) {
+    .routerLinks h3 {
+        font-size: 1.5rem;
+    }
+
+    .iconDiv {
+        margin: 0 0.2rem;
+    }
+}
+
+@media (max-width:991px) {
+
+    .design,
+    .footer-categories {
+        margin-bottom: 1rem;
+    }
+
+    :dir(rtl) {
+        .footer-right {
+            text-align: center !important;
+        }
+    }
+    .mediaICons{
+        margin-bottom: 1rem;
+    }
+    .gy-5{
+        --bs-gutter-y: 4rem !important;
+    }
+}
+
+@media(max-width:565px) {
+    .sec-row {
+        padding-top: 0rem;
+    }
+}
+
+@media(max-width:320px) {
+    .iconDiv {
+        margin: 0 .2rem;
+    }
+
+    .footer-right {
+        font-size: 14px !important;
+        font-weight: 500;
+       
+
+    }
+}
+
+.footer-categories div {
+    font-size: .9rem;
+    font-weight: 500;
+    margin-right: 2rem;
+    // text-decoration: underline;
+}
+
+
+.footer-right {
+    font-size: 1rem;
+    font-weight: 400;
+    // color: rgba(255, 255, 255, 0.6);
+}
+
+.sec-row {
+    border-top: 1px solid #D9DBE9;
+    padding-top: 2rem;
+    color: white;
+}
+
+.design {
+    cursor: pointer;
+}

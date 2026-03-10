@@ -1,0 +1,290 @@
+.main-sec,
+.requist ,
+.design {
+    background-color: #FAFCFF;
+
+}
+:dir(rtl) {
+    .me-md-3 {
+        margin-left: 1rem;
+        margin-right: 0rem !important;
+    }
+
+    .right {
+        display: none;
+    }
+
+    .image{
+         margin-left: 0px!important;
+         margin-right: auto!important;
+    }
+
+}
+
+:dir(ltr) {
+    .left {
+        display: none;
+    }
+}
+.pages {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+}
+
+app-card{
+    cursor: pointer;
+}
+
+.mainPage {
+    color: #303B4A80;
+
+    i{
+         display: inline-block;
+    width: 14px;  /* Match your font-size */
+    height: 14px;
+    line-height: 1;
+    /* Optional: Add a placeholder color while loading */
+    background-color: transparent;
+    }
+
+}
+fa-icon{
+    display: inline;
+    // align-items: baseline;
+}
+.angle {
+    color: #4795FD;
+}
+
+.project-cont h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #303B4A;
+    line-height: 1.2;
+    margin-bottom: 1.3rem;
+    min-height: 3.6rem;
+    contain: layout style paint;
+}
+
+p {
+    color: #303B4A;
+    font-weight: 500;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    min-height: 7.2rem;
+    contain: layout style paint;
+}
+
+h3 {
+    font-size: 2.3rem;
+    color: #303B4A;
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+    min-height: 3rem;
+    contain: layout style paint;
+}
+
+:dir(rtl) {
+    .project-cont h1 {
+        min-height: 4.2rem;
+        line-height: 1.3;
+    }
+    
+    p {
+        min-height: 10.8rem;
+        line-height: 1.9;
+    }
+    
+    h3 {
+        min-height: 3.6rem;
+        line-height: 1.4;
+    }
+}
+
+
+ul {
+    padding: 0rem 2rem;
+
+    li {
+        color: #303B4AE5;
+        font-weight: 500;
+        font-size: 1rem;
+    }
+}
+.imgCol{
+    display: flex;
+    align-items: center;
+    min-height: 300px;
+    contain: layout style paint;
+    /* Reserve space to prevent layout shift */
+    // background-color: #f8f8f8;
+}
+.image {
+     width: 100%;
+     margin-left: auto;
+     display: flex;
+     justify-content: flex-end;
+     align-items: center;
+     contain: layout style paint;
+}
+
+.image img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: cover;
+    aspect-ratio: 411 / 379;
+    max-width: 85%;
+    contain: paint;
+    display: block;
+    // background-color: #f0f0f0; /* Placeholder while loading */
+}
+
+.req-col {
+    background-color: #2C5FA226;
+    border-radius: 15px;
+    // padding-right: 0rem;
+}
+
+
+
+.text h3 {
+    color: #303B4A;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 4rem;
+}
+
+.text .btnn {
+    background-image: linear-gradient(120.42deg, #5D9ED5 20.99%, #2C5FA2 67.64%);
+    font-size: 1rem;
+    color: white;
+    padding: 1rem 4rem;
+    border-radius: 15px;
+    margin-top: 1.3rem;
+    border: none;
+}
+.text .btnn:hover {
+    background-image: none !important; /* Remove gradient on hover */
+    background-color: #303B4A !important; /* Solid color on hover */
+}
+
+.btn:hover {
+    background: #303B4A !important;
+    background-image: none; 
+}
+
+
+
+.content.show {
+  max-height: 200px; /* or enough to fit your content */
+  opacity: 1;
+}
+
+@media (max-width:991px) {
+    .imgCol {
+        min-height: auto;
+    }
+    .image {
+        justify-content: center;
+        margin-bottom: 2rem;
+        margin-right:auto ;
+        max-width: 100%;
+    }
+    .image img {
+        max-width: 100%;
+    }
+   
+}
+
+@media (max-width: 565px) {
+    .project-cont h1 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+        min-height: 2.2rem;
+    }
+
+    .project-cont p,
+    ul li,
+    .text .btnn {
+        font-size: 1rem;
+    }
+    
+    .project-cont p {
+        min-height: 8rem;
+        line-height: 1.6;
+    }
+
+    .image {
+        width: 100% !important;
+    }
+
+    .project-cont h3 {
+        font-size: 1.5rem;
+        min-height: 2rem;
+        line-height: 1.3;
+    }
+
+    ul {
+        padding: 0 1.2rem;
+    }
+
+    .text h3 {
+        font-size: 1.2rem;
+        margin-top: 2.5rem;
+    }
+
+    .text .btn {
+        padding: .7rem 3rem;
+    }
+
+    .pages {
+        font-size: 14px;
+    }
+    .cardRow{
+       --bs-gutter-x: 0.5rem; 
+    }
+    
+    :dir(rtl) {
+        .project-cont h1 {
+            min-height: 2.6rem;
+        }
+        
+        .project-cont p {
+            min-height: 10.8rem;
+            line-height: 1.7;
+        }
+        
+        .project-cont h3 {
+            min-height: 2.4rem;
+        }
+    }
+}
+@media (max-width:320px) {
+    .toyota-card{
+        width: 100%;
+    }
+}
+
+.content-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.content-wrapper.expanded {
+  max-height: 200px; /* Adjust based on your content height */
+}
+
+.fa-solid {
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.fa-angle-up {
+  transform: rotate(0deg);
+}
+
+.fa-angle-down {
+  transform: rotate(180deg);
+}

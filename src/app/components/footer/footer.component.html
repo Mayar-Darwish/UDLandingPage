@@ -1,0 +1,114 @@
+<section class="footer mt-5">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-xl-3 col-lg-4 d-flex justify-content-lg-center justify-content-start">
+        <div class="logo-div">
+          <div class="logoImg">
+            <!-- <img src="../../../../assets/Layer 2.svg" alt="" /> -->
+            <img ngSrc="/assets/images/Layer 2.svg" width="243" height="55" alt="" (click)="openWebsite('home')" />
+
+          </div>
+          <p class="text">
+            {{ "footer.leftText" | translate }}
+          </p>
+
+          <div class="mediaICons">
+            <div class="icons d-flex">
+              <i class="fa-brands fa-instagram fa-xl me-3"></i>
+              <i class="fa-brands fa-x-twitter fa-xl me-3"></i>
+
+              <i class="fa-brands fa-google-drive fa-xl me-3"></i>
+              <i class="fa-brands fa-linkedin fa-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-lg-2 col-6 d-flex justify-content-lg-center justify-content-start">
+        <div class="routerLinks">
+          <!-- <h3>{{'footer.quicklinks' |translate}} </h3> -->
+          <ul>
+            <li>
+              <a href="https://www.udtech-sa.com/about-us">{{ "NAV.about" | translate }}</a>
+              <!-- (click)="openWebsite('about-us')" -->
+            </li>
+            <li>
+              <a href="https://www.udtech-sa.com/company">{{ "NAV.ourCompany" | translate }}</a>
+
+            </li>
+
+            <li>
+              <a  href="https://www.udtech-sa.com/service" >{{ "NAV.services" | translate }}</a>
+            </li>
+
+            <li>
+              <a href="https://www.udtech-sa.com/projects" >{{ "NAV.PROJECTS" | translate }}</a>
+            </li>
+
+            <li>
+              <a href="https://www.udtech-sa.com/clients" >{{ "NAV.clients" | translate }}</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-3 col-lg-2 col-6 d-flex justify-content-lg-center justify-content-start">
+        <div class="routerLinks">
+          <!-- <h3>{{'footer.other' |translate}}</h3> -->
+          <ul>
+            <li>
+              <a  href="https://www.udtech-sa.com/technologies" >{{ "NAV.technologies" | translate }}</a>
+            </li>
+            <li>
+              <a href="https://www.udtech-sa.com/contact" >{{ "NAV.contact" | translate }}</a>
+            </li>
+            <li>
+              <a href="https://www.udtech-sa.com/technical-advice" >{{'footer.techAdvice' | translate}}</a>
+            </li>
+            <li>
+              <a href="https://drive.google.com/file/d/1MoYUxkix9M1m-QlK0wyUu3A1DCRSFWOS/view" target="_blank">{{
+                "NAV.companyProfile" | translate }}</a>
+            </li>
+            <li>
+              <a href="tel:+966599209361">{{ "NAV.callUs" | translate }}</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-xl-3 col-lg-4 d-flex justify-content-lg-center justify-content-start">
+        <div class="installLinks">
+          <!-- <h3>{{'footer.installApp' |translate}}</h3> -->
+
+          <div class="info-div d-flex flex-column h-100">
+            <div class="info-content d-flex justify-content-start align-items-center mb-3">
+              <!-- <i class="fa-solid fa-envelope fa-xl  me-3"></i> -->
+               <fa-icon [icon]="['fas','envelope']" class="me-3  text-white icon"></fa-icon>
+              <a href="mailto:info@udtech-sa.com" class="content">info&#64;udtech-sa.com</a>
+            </div>
+            <div class="info-content two d-flex justify-content-start align-items-center mb-3">
+               <fa-icon [icon]="['fas','phone-volume']" class="me-md-4 me-3 text-white icon"></fa-icon>
+              <!-- <i class="fa-solid fa-phone-volume fa-xl me-3"></i> -->
+              <a [href]="'tel:' + ('phoneNumber' | translate)" class="content">
+                {{ "phoneNumber" | translate }}
+              </a>
+            </div>
+            <div class="info-content two d-flex justify-content-start align-items-center">
+              <!-- <i class="fa-solid fa-location-dot fa-xl me-3 "></i> -->
+               <fa-icon [icon]="['fas','location-dot']" class="me-md-4 me-3 text-white icon"></fa-icon>
+              <a href="https://www.google.com/maps?ll=21.572239,39.180293&z=16&t=m&hl=en&gl=EG&mapclient=embed&cid=4320680662991386268"
+                class="content" target="_blank" [innerHTML]="'footer.address' | translate"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row sec-row mt-3 mb-4">
+
+      <div class="col-12">
+        <!-- <div class="footer-right design text-lg-start text-center " (click)="navigate()"> -->
+        <div class="footer-right design text-center" (click)="openWebsite('home')">
+          {{ "footer.copyRight" | translate }}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

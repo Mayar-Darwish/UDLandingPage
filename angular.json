@@ -34,10 +34,18 @@
             "styles": [
               "src/styles.scss"
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+            ]
           },
           "configurations": {
             "production": {
+              "optimization": true,
+              "sourceMap": false,
+              
+              "namedChunks": false,
+
+              "aot": true,
               "budgets": [
                 {
                   "type": "initial",
@@ -98,5 +106,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

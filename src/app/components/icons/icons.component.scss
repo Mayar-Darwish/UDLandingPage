@@ -1,0 +1,192 @@
+// // RTL specific styles
+// :dir(rtl).whatsapp-button .social-media-icons li {
+//     padding-right: 0px !important;
+//     padding-left: 30px !important;
+// }
+
+// :dir(rtl).whatsapp-button {
+//     left: 5px;
+//     right: auto !important;
+//     position: sticky !important;
+//     z-index: 999 !important;
+// }
+
+// .whatsapp-button {
+//     bottom: 75px;
+//     position: sticky !important;
+//     right: 5px;
+//     z-index: 999 !important;
+//     width: auto;
+//     height: auto;
+    
+//     .social-media-icons {
+//         margin-top: 30px;
+//         list-style: none;
+//         display: flex; // Changed from grid to flex
+//         flex-direction: column; // Stack items vertically
+//         align-items: flex-end; // Align to right by default (left in RTL)
+//         padding: 0;
+//         margin: 0;
+
+//         li {
+//             display: block; // Changed from inline-block
+//             padding-right: 30px;
+//             margin-bottom: 20px;
+//         }
+//     }
+// }
+
+// .whatsapp-button ul li a {
+//     font-size: 30px;
+//     background-color: rgb(44, 95, 162);
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//     height: 55px;
+//     width: 55px;
+//     color: rgb(255, 255, 255) !important;
+//     border-radius: 10px;
+//     transition: 0.8s ease-out;
+//     text-decoration: none;
+//     visibility: visible !important;
+//     opacity: 1 !important;
+// }
+
+// .whatsapp-button ul li a i,
+// .whatsapp-button ul li a svg {
+//     visibility: visible !important;
+//     opacity: 1 !important;
+//     color: rgb(255, 255, 255) !important;
+// }
+
+// .whatsapp-button ul {
+//     margin-bottom: .5rem;
+// }
+
+// .whatsapp-button .social-media-icons a:hover {
+//     transform: scale(1.1);
+// }
+
+// @media (max-width: 565px) {
+//     .whatsapp-button {
+//         bottom: 0px;
+//         right: -5px;
+
+//         .social-media-icons li {
+//             padding-right: 26px;
+//             margin-bottom: 14px;
+//         }
+//     }
+
+//     :dir(rtl) {
+//         .whatsapp-button {
+//             left: 5px !important;
+//             right: auto !important;
+//         }
+
+//     }
+
+//     :dir(rtl).whatsapp-button .social-media-icons li {
+//         padding-right: 0px !important;
+//         padding-left: 26px !important;
+//     }
+
+//     .whatsapp-button ul li a {
+//         font-size: 25px;
+//         height: 44px;
+//         width: 44px;
+//     }
+// }
+
+
+// RTL specific styles
+:dir(rtl).whatsapp-button .social-media-icons li {
+    padding-right: 0px !important;
+    padding-left: 30px !important;
+}
+
+:dir(rtl).whatsapp-button {
+
+    left: 5px;
+    right: auto !important;
+}
+
+.whatsapp-button {
+    bottom: 75px;
+    position: fixed;
+    right: 5px;
+    z-index: 100;
+
+    .social-media-icons {
+        margin-top: 30px;
+        list-style: none;
+        display: flex; // Changed from grid to flex
+        flex-direction: column; // Stack items vertically
+        align-items: flex-end; // Align to right by default (left in RTL)
+        padding: 0;
+        margin: 0;
+
+        li {
+            display: block; // Changed from inline-block
+            padding-right: 30px;
+            margin-bottom: 20px;
+        }
+    }
+}
+
+.whatsapp-button ul li a {
+    font-size: 30px;
+    background-color: rgb(44, 95, 162);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 55px;
+    width: 55px;
+
+    color: rgb(255, 255, 255) !important;
+    border-radius: 10px;
+    transition: 0.8s ease-out;
+    text-decoration: none;
+
+
+    
+}
+
+.whatsapp-button ul {
+    margin-bottom: .5rem;
+}
+
+.whatsapp-button .social-media-icons a:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 565px) {
+    .whatsapp-button {
+        bottom: 0px;
+        right: -5px;
+
+        .social-media-icons li {
+            padding-right: 26px;
+            margin-bottom: 14px;
+        }
+    }
+
+    :dir(rtl) {
+        .whatsapp-button {
+            left: 5px !important;
+            right: auto !important;
+        }
+
+    }
+
+    :dir(rtl).whatsapp-button .social-media-icons li {
+        padding-right: 0px !important;
+        padding-left: 26px !important;
+    }
+
+    .whatsapp-button ul li a {
+        font-size: 25px;
+        height: 44px;
+        width: 44px;
+    }
+}

@@ -1,0 +1,14 @@
+<div class="card-cont ">
+    <div class="card-image">
+        <!-- Responsive image with sizing hints for browser optimization -->
+        <img 
+             [ngSrc]="image"
+             width="273"
+             height="252"
+             alt="{{title}}"
+             [priority]="isPriority ? true : null"
+             sizes="(max-width: 600px) 100vw, 30vw"
+             >
+    </div>
+    <h5 class="text-center ">{{title | translate }}</h5>
+</div>

@@ -1,0 +1,18 @@
+<section class="home">
+    <section class="servDetails">
+        <app-service-details></app-service-details>
+    </section>
+    <section class="reviews">
+         @defer (on viewport) {
+        <app-reviews></app-reviews>
+         }@placeholder {
+      <div class="skeleton-section"></div>
+    }
+    </section>
+    <section class="services">
+         @defer (on idle) {
+        <app-services></app-services>
+         }
+    </section>
+   
+</section>
