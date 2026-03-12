@@ -1,97 +1,119 @@
 // Import Font Awesome CSS from local package
-@import '@fortawesome/fontawesome-free/css/all.min.css';
+// @import "@fortawesome/fontawesome-free/css/all.min.css";
 
 // Define font-display swap for web fonts to prevent FOUT and reduce CLS
-@font-face {
-  font-family: 'Poppins';
-  font-display: swap;
-  /* Font metric overrides to prevent layout shift */
-  size-adjust: 107.5%;
-  ascent-override: 88%;
-  descent-override: 24%;
-  line-gap-override: 0%;
-}
+// @font-face {
+//   font-family: "Poppins";
+//   font-display: swap;
+//   src: local("Poppins");
+//   /* Font metric overrides to prevent layout shift */
+//   size-adjust: 107.5%;
+//   ascent-override: 88%;
+//   descent-override: 24%;
+//   line-gap-override: 0%;
+// }
 
-@font-face {
-  font-family: 'Cairo';
-  font-display: swap;
-  /* Font metric overrides to prevent layout shift */
-  size-adjust: 105%;
-  ascent-override: 88%;
-  descent-override: 24%;
-  line-gap-override: 0%;
-}
+// @font-face {
+//   font-family: "Cairo";
+//   font-display: swap;
+//   src: local("Cairo");
+//   /* Font metric overrides to prevent layout shift */
+//   size-adjust: 105%;
+//   ascent-override: 88%;
+//   descent-override: 24%;
+//   line-gap-override: 0%;
+// }
 
 // Your custom styles below
 
 /* Image optimization - prevent layout shifts */
 img {
-    /* Placeholder while loading to prevent layout shifts */
-    // background-color: #f0f0f0;
-    display: block;
+  /* Placeholder while loading to prevent layout shifts */
+  // background-color: #f0f0f0;
+  display: block;
 }
 
 /* Reserve space for Font Awesome icons to prevent shift */
 i.fa-solid,
 i.fa-brands,
 i.fa-regular {
-    display: inline-block;
-    width: auto;
-    height: auto;
-    /* Prevent line-height from affecting layout */
-    line-height: normal;
-    vertical-align: -0.125em;
-    /* Ensure icons are visible */
-    visibility: visible !important;
-    opacity: 1 !important;
+  display: inline-block;
+  width: auto;
+  height: auto;
+  /* Prevent line-height from affecting layout */
+  line-height: normal;
+  vertical-align: -0.125em;
+  /* Ensure icons are visible */
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 /* Font Awesome icon library styles */
-.fa, [class^="fa-"], [class*=" fa-"] {
-    visibility: visible !important;
-    opacity: 1 !important;
+.fa,
+[class^="fa-"],
+[class*=" fa-"] {
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 /* fa-icon component from angular FontAwesome */
 fa-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    visibility: visible !important;
-    opacity: 1 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 fa-icon svg {
-    display: inline-block;
-    visibility: visible !important;
-    opacity: 1 !important;
+  display: inline-block;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    background-color: #fff;
-    /* Use system fonts first, then web fonts - prevents FOUT */
-    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif !important;
-    line-height: 1.6;
-    font-size-adjust: 0.5;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  /* Use system fonts first, then web fonts - prevents FOUT */
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif !important;
+  line-height: 1.6;
+  font-size-adjust: 0.5;
 }
 
 :dir(rtl) {
-    body {
-        /* Arabic version uses Cairo font */
-        font-family: "Cairo", "Arabic Typesetting", "Traditional Arabic", system-ui, sans-serif !important;
-        line-height: 1.7;
-        font-size-adjust: 0.46;
-    }
+  body {
+    /* Arabic version uses Cairo font */
+    font-family:
+      "Cairo", "Arabic Typesetting", "Traditional Arabic", system-ui, sans-serif !important;
+    line-height: 1.7;
+    font-size-adjust: 0.46;
+  }
 }
 
 /* Prevent font-related layout shifts by reserving space */
-h1, h2, h3, h4, h5, h6, p {
-    contain: layout style paint;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  contain: layout style paint;
 }
 
 /* Prevent font-related layout shifts by reserving space */
-h1, h2, h3, h4, h5, h6, p {
-    contain: layout style paint;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  contain: layout style paint;
 }

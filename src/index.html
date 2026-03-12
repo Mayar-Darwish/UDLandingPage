@@ -1,106 +1,94 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>UDTech</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
-<head>
-  <!-- Google Tag Manager -->
-  <script>
-    (function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-      f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-KXBF57L');
-  </script>
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <meta charset="utf-8">
-  <title>UDTech</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
 
-  <link rel="dns-prefetch" href="//fonts.googleapis.com">
-  <link rel="dns-prefetch" href="//fonts.gstatic.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Preload LCP image -->
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/images/custom(1).webp"
+      fetchpriority="high"
+    />
 
+    <!-- Preconnect for Google Tag Manager -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
 
-  <!-- Load fonts with preload + onload to prevent blocking and double downloads
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" onload="this.rel='stylesheet'">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" onload="this.rel='stylesheet'"> -->
+    <!-- Critical styles -->
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+        font-family:
+          "Poppins",
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Arial,
+          sans-serif;
+        line-height: 1.6;
+      }
 
-  <!-- Step 1: Early fetch hint (no duplicate risk) -->
-  <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cairo:wght@400;600;700&display=swap">
+      .sticky-nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
 
-  <!-- Step 2: Non-blocking stylesheet apply -->
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cairo:wght@400;600;700&display=swap"
-    media="print" onload="this.media='all'">
+      .navbar {
+        background-color: #fafcff;
+        backdrop-filter: blur(18px);
+        z-index: 4;
+      }
+    </style>
+  </head>
 
-  <noscript>
-    <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cairo:wght@400;600;700&display=swap">
-  </noscript>
+  <body>
+    <app-root></app-root>
 
+    <!-- Google Tag Manager (delayed) -->
+    <script>
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+              "gtm.start": new Date().getTime(),
+              event: "gtm.js",
+            });
 
-  <!-- Defer Bootstrap CSS loading - load after fonts -->
-  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" media="print"
-    onload="this.media='all'; this.rel='stylesheet'">
+            var f = d.getElementsByTagName(s)[0],
+              j = d.createElement(s),
+              dl = l != "dataLayer" ? "&l=" + l : "";
 
-  <!-- Font Awesome loaded via Angular styles.scss from local package -->
+            j.async = true;
+            j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
 
-  <!-- Fallback for JS disabled -->
-  <noscript>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-  </noscript>
-
-  <!-- Critical image preload -->
-  <link rel="preload" as="image" href="/assets/images/custom(1).webp" fetchpriority="high">
-
-  <!-- Inline critical styles to avoid render blocking -->
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #fff;
-    }
-
-    .sticky-nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .navbar {
-      background-color: #fafcff;
-      backdrop-filter: blur(18px);
-      z-index: 4;
-    }
-  </style>
-
-</head>
-
-<body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXBF57L" height="0" width="0"
-      style="display:none;visibility:hidden"></iframe>
-  </noscript>
-  <app-root></app-root>
-
-  <!-- Track font loading with native Font Loading API -->
-  <script>
-    if (document.fonts) {
-      document.fonts.ready.then(function () {
-        document.documentElement.classList.add('fonts-loaded');
+            f.parentNode.insertBefore(j, f);
+          })(window, document, "script", "dataLayer", "GTM-KXBF57L");
+        }, 2000);
       });
-    }
-  </script>
-</body>
-
+    </script>
+  </body>
 </html>
